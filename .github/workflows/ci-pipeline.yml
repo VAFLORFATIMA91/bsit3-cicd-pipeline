@@ -31,7 +31,7 @@ jobs:
       # Stage 3: Automated Unit Testing
       - name: Run Automated Unit Tests
         run: pytest -v
-
+        
       # Stage 4: Packaging & Artifact Generation
       - name: Package Application
         run: zip -r app-build-${{ github.sha }}.zip calculator.py
